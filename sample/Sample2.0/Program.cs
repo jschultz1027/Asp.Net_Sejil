@@ -19,9 +19,7 @@ namespace sample
     public class Program
     {
         public static void Main(string[] args)
-        {
-            AppContext.SetSwitch("System.Net.Http.UseSocketsHttpHandler", false);
-
+        {           
             BuildWebHost(args).Run();
         }
 
